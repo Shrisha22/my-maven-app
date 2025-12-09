@@ -2,9 +2,9 @@ pipeline {
     agent any
 
     tools {
-        maven 'M3'   // This must match the Maven name in Jenkins
-    }
-
+    jdk 'JDK17'
+    maven 'M3'
+}
     stages {
         stage('Checkout') {
             steps {
